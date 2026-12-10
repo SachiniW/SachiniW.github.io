@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sachini Wickramasinghe</title>
+<meta name="claude:search" content="A simple personal academic homepage for an electrical engineering PhD candidate. It has a short bio with CV, email, Google Scholar, GitHub and LinkedIn links, a photo, an experience, education and support list with organization logos, and selected publications with venue tags and paper links, on a plain white page with blue accents. Similar to an AcademicPages-style researcher website.">
+<meta name="description" content="Sachini Wickramasinghe, Ph.D. candidate at USC working on hardware–software co-design for efficient transformer and vision foundation-model inference on FPGAs.">
+<meta property="og:title" content="Sachini Wickramasinghe">
+<meta property="og:description" content="Ph.D. candidate at USC working on hardware–software co-design for efficient transformer inference on FPGAs.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* VOICE: plain and quiet, like an AcademicPages homepage.
+   IDEA: a researcher's home page: bio, experience, selected publications.
+   PICTURE: the profile photo and organization logos.
+   COLOUR and TYPE: white ground, ink text, one blue accent; Source Sans 3.
+   LAYOUT: one 56rem column; bio beside photo, then two lists. Light theme only, by request. */
+:root{--bg:#fff;--surface:#f6f8fa;--fg:#1f2328;--muted:#59636e;--line:#dde3e9;--accent:#1d5da8;--accent-tint:#eaf1fa;--font:"Source Sans 3",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 var(--font);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));overflow-x:clip;-webkit-font-smoothing:antialiased}
+.wrap{max-width:56rem;margin-inline:auto}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+h1,h2,h3{text-wrap:balance}
+h2{font-size:1.4rem;line-height:1.25;margin:0 0 4px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-size:1.05rem;line-height:1.35;margin:0}
+section{padding-top:44px}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-block;padding:2px 10px;border:1px solid var(--line);border-radius:5px;font-size:.82rem;font-weight:600;color:var(--fg);background:var(--bg)}
+.btn:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding-block:16px;border-bottom:1px solid var(--line)}
+.brand{color:var(--fg);font-weight:700}
+.nav{display:flex;flex-wrap:wrap;gap:2px 20px;font-size:.95rem}
+.nav a{color:var(--muted);font-weight:600}.nav a:hover{color:var(--accent);text-decoration:none}
+</style>
+<header class="top">
+  <a class="brand" href="#about">Sachini Wickramasinghe</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#publications">Publications</a>
+    <a href="files/cv.pdf" target="_blank" rel="noopener">CV</a>
+  </nav>
+</header>
+
+<main>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) 12rem;gap:40px;align-items:start;padding-top:40px}
+.about h1{font-size:clamp(1.75rem,1.4rem + 1.2vw,2.2rem);line-height:1.15;margin:0 0 16px}
+.about p{margin:0 0 12px;max-width:40em}
+.about strong{font-weight:600}
+.links{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.links a{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:3px 12px;border:1px solid var(--line);border-radius:6px;color:var(--fg);font-size:.95rem;font-weight:600}
+.links a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.links svg{width:15px;height:15px;flex:none;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.side{display:flex;flex-direction:column;align-items:center;gap:10px}
+.photo{width:12rem;max-width:100%;aspect-ratio:1;border-radius:12px;object-fit:cover;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);font-size:1.8rem;font-weight:700}
+.photo{position:relative;overflow:hidden}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.place{font-size:.92rem;color:var(--muted);font-style:italic}
+@media (max-width:640px){.about{grid-template-columns:minmax(0,1fr);gap:18px;padding-top:28px}.side{order:-1;flex-direction:row;gap:14px}.photo{width:5.5rem;border-radius:50%;font-size:1.2rem}}
+</style>
+<section class="about" id="about" aria-label="About">
+  <div>
+    <h1>Hi, I’m Sachini Wickramasinghe.</h1>
+    <p>I’m a Ph.D. candidate in Electrical Engineering at the University of Southern California, advised by <a href="https://sites.usc.edu/prasanna/" target="_blank" rel="noopener">Prof. Viktor Prasanna</a> in the <a href="https://sites.usc.edu/fpga/" target="_blank" rel="noopener">FPGA/Parallel Computing Lab</a>. I work on <strong>hardware–software co-design</strong> for <strong>efficient transformer and vision foundation-model inference on FPGAs</strong>, spanning model compression, hardware-aware model design, and accelerator architectures.</p>
+    <ul class="links">
+      <li><a href="files/cv.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>CV</a></li>
+      <li><a href="mailto:shwickra@usc.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a></li>
+      <li><a href="https://scholar.google.com/citations?user=08dTl5YAAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>Google Scholar</a></li>
+      <li><a href="https://github.com/SachiniW" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg>GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/sachini-wickramasinghe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-7M12 13.5a2.5 2.5 0 0 1 5 0V17"/></svg>LinkedIn</a></li>
+    </ul>
+  </div>
+  <div class="side">
+    <!-- Photo: photo.jpeg next to index.html. If it is missing, the initials show instead. -->
+    <div class="photo"><span aria-hidden="true">SW</span><img src="photo.jpeg" alt="Sachini Wickramasinghe"></div>
+    <span class="place">Los Angeles, California</span>
+  </div>
+</section>
+
+<style>
+.entry{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;padding-block:16px}
+.entry+.entry{border-top:1px solid var(--line)}
+.logo{position:relative;width:52px;height:52px;border-radius:10px;background:var(--accent-tint);color:var(--accent);display:grid;place-items:center;font-size:.72rem;font-weight:700;letter-spacing:.02em;overflow:hidden}
+.logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:4px;background:var(--bg);border:1px solid var(--line);border-radius:10px;opacity:0}
+.logo img.ok{opacity:1}
+.e-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 16px}
+.when{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:.95rem}
+.role{margin:1px 0 0;font-weight:600}
+.entry p.desc{margin:3px 0 0;color:var(--muted)}
+</style>
+<section id="experience" aria-labelledby="exp-h">
+  <h2 id="exp-h">Experience, Education &amp; Support</h2>
+  <!-- Logos load automatically from each organization's website icon (and Wikipedia for NSF).
+       To use your own file instead, put it in a folder named "logos" next to index.html with the
+       name listed first in data-srcs (e.g. logos/usc.png); it takes priority. If no logo loads,
+       the short name shows. -->
+
+  <div class="entry">
+    <div class="logo" aria-hidden="true">USC<img alt="" data-srcs="logos/usc.png|https://viterbischool.usc.edu/wp-content/uploads/2026/10/USC-Shield-BlackBG.png|https://www.google.com/s2/favicons?sz=128&amp;domain=usc.edu"></div>
+    <div>
+      <div class="e-head"><h3>University of Southern California</h3><span class="when">2023 – present</span></div>
+      <p class="role">Ph.D. in Electrical Engineering · M.S. in Electrical and Computer Engineering</p>
+      <p class="desc">FPGA/Parallel Computing Lab, Ming Hsieh Department of Electrical and Computer Engineering.</p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="logo" aria-hidden="true">NSF<img alt="" data-srcs="logos/nsf.png|https://en.wikipedia.org/wiki/Special:FilePath/NSF.svg?width=128|https://www.google.com/s2/favicons?sz=128&amp;domain=nsf.gov"></div>
+    <div>
+      <div class="e-head"><h3><a href="https://iucrc.nsf.gov/centers/center-for-intelligent-distributed-embedded-applications-and-systems-ideas" target="_blank" rel="noopener">NSF IUCRC IDEAS Center</a></h3></div>
+      <p class="role">Center for Intelligent, Distributed, Embedded Applications and Systems</p>
+      <p class="desc">Several of my research collaborations came through the center’s USC site, directed by Prof. Viktor Prasanna.</p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="logo" aria-hidden="true">SNPS<img alt="" data-srcs="logos/synopsys.jpg|logos/synopsys.png|https://www.google.com/s2/favicons?sz=128&amp;domain=synopsys.com"></div>
+    <div>
+      <div class="e-head"><h3>Synopsys, Sri Lanka</h3><span class="when">May 2022 – Jul 2023</span></div>
+      <p class="role">Research &amp; Development Engineer, Systems Design Group</p>
+      <p class="desc">ZeBu Automation, Quality and Analytics team: process automation, databases and customer dashboards.</p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="logo" aria-hidden="true">UoM<img alt="" data-srcs="logos/uom.png|https://www.google.com/s2/favicons?sz=128&amp;domain=uom.lk"></div>
+    <div>
+      <div class="e-head"><h3>University of Moratuwa, Sri Lanka</h3><span class="when">2017 – 2022</span></div>
+      <p class="role">B.Sc. (Hons) in Electronic and Telecommunication Engineering</p>
+      <p class="desc">First Class Honours; Dean’s List in every semester.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.pubs-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;padding-bottom:8px;margin-bottom:4px;border-bottom:1px solid var(--line)}
+.pubs-head h2{border:0;padding:0;margin:0}
+.pubs-note{font-size:.92rem;color:var(--muted)}
+.pubs{list-style:none;margin:0;padding:0}
+.pub{padding-block:16px}
+.pub+.pub{border-top:1px solid var(--line)}
+.venue{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-bottom:4px;font-size:.85rem;color:var(--muted)}
+.chip{display:inline-block;padding:1px 8px;border-radius:5px;background:var(--accent-tint);color:var(--accent);font-weight:700;white-space:nowrap}
+.award{display:inline-block;padding:1px 8px;border-radius:5px;background:var(--fg);color:var(--bg);font-weight:700}
+.pub h3 a{color:var(--fg)}.pub h3 a:hover{color:var(--accent)}
+.authors{margin:3px 0 0;font-size:.92rem;color:var(--muted)}
+.authors b{color:var(--fg)}
+.pub .desc{margin:6px 0 8px;max-width:44em}
+</style>
+<section id="publications" aria-labelledby="pub-h">
+  <div class="pubs-head">
+    <h2 id="pub-h">Selected Publications</h2>
+    <span class="pubs-note">* Equal contribution · <a href="https://scholar.google.com/citations?user=08dTl5YAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></span>
+  </div>
+  <ol class="pubs">
+    <li class="pub">
+      <div class="venue"><span class="chip">ACM TRETS 2026</span><span class="chip">FPL 2026</span>ACM Transactions on Reconfigurable Technology and Systems · Presented at FPL 2026 (Journal Track)</div>
+      <h3><a href="https://arxiv.org/abs/2603.03598" target="_blank" rel="noopener">ARMOR: Robust and Efficient CNN-Based SAR ATR through Model-Hardware Co-Design</a></h3>
+      <p class="authors"><b>Sachini Wickramasinghe</b>*, Tian Ye*, Cauligi Raghavendra, Viktor Prasanna</p>
+      <p class="desc">Robustness-aware, hardware-guided pruning combined with configurable FPGA accelerators; up to 68.1× (6.4×) lower latency than CPU (GPU).</p>
+      <div class="btns"><a class="btn" href="https://arxiv.org/abs/2603.03598" target="_blank" rel="noopener">arXiv</a></div>
+    </li>
+    <li class="pub">
+      <div class="venue"><span class="chip">FCCM 2026</span>IEEE Symposium on Field-Programmable Custom Computing Machines</div>
+      <h3><a href="https://doi.org/10.1109/FCCM68464.2026.00042" target="_blank" rel="noopener">FASTR: FPGA-based Acceleration of Hierarchical Foundation Models for SAR ATR</a></h3>
+      <p class="authors"><b>Sachini Wickramasinghe</b>, Cauligi Raghavendra, Viktor Prasanna</p>
+      <p class="desc">A hierarchy-aware FPGA accelerator with an optimized on-chip memory organization and a unified processing engine for hierarchical transformer foundation models.</p>
+      <div class="btns"><a class="btn" href="https://doi.org/10.1109/FCCM68464.2026.00042" target="_blank" rel="noopener">Paper</a><a class="btn" href="https://drive.google.com/file/d/1Qva6IbIYYekYggjKKfFXN-bYRSMrcZnm/view?usp=drive_link" target="_blank" rel="noopener">PDF</a></div>
+    </li>
+    <li class="pub">
+      <div class="venue"><span class="chip">SPIE DCS 2026</span>Algorithms for Synthetic Aperture Radar Imagery XXXIII<span class="award">Best Student Paper</span></div>
+      <h3><a href="https://doi.org/10.1117/12.3094718" target="_blank" rel="noopener">DINOSAR: Generalizing SAR Automatic Target Recognition at Scale</a></h3>
+      <p class="authors"><b>Sachini Wickramasinghe</b>*, Jacob Fein-Ashley*, Cauligi Raghavendra, Viktor Prasanna</p>
+      <p class="desc">A DINO-based foundation model with parameter-efficient adaptation and SAR-aware training for few-shot generalization.</p>
+      <div class="btns"><a class="btn" href="https://doi.org/10.1117/12.3094718" target="_blank" rel="noopener">Paper</a><a class="btn" href="https://drive.google.com/file/d/1OOPTtbeH2VNikTCUN9nh9MsF2-OwyNoY/view?usp=drive_link" target="_blank" rel="noopener">PDF</a></div>
+    </li>
+    <li class="pub">
+      <div class="venue"><span class="chip">ISFPGA 2026</span>ACM/SIGDA International Symposium on Field-Programmable Gate Arrays · Poster</div>
+      <h3>A Model-Hardware Co-design Framework for Robust and Efficient CNN-Based SAR ATR</h3>
+      <p class="authors"><b>Sachini Wickramasinghe</b>, Tian Ye, Cauligi Raghavendra, Viktor Prasanna</p>
+      <p class="desc">Poster on the co-design framework behind ARMOR.</p>
+    </li>
+    <li class="pub">
+      <div class="venue"><span class="chip">FCCM 2025</span>IEEE Symposium on Field-Programmable Custom Computing Machines</div>
+      <h3><a href="https://ieeexplore.ieee.org/document/11008988" target="_blank" rel="noopener">SMART: High-Performance SAR ATR through Model-Architecture Co-Design on FPGA</a></h3>
+      <p class="authors"><b>Sachini Wickramasinghe</b>, Yi-Chien Lin, Cauligi Raghavendra, Viktor Prasanna</p>
+      <p class="desc">An attention-enhanced CNN co-designed with its FPGA accelerator for low-latency, energy-efficient inference.</p>
+      <div class="btns"><a class="btn" href="https://ieeexplore.ieee.org/document/11008988" target="_blank" rel="noopener">Paper</a></div>
+    </li>
+    <li class="pub">
+      <div class="venue"><span class="chip">SPIE DCS 2024</span>Image Sensing Technologies: Materials, Devices, Systems, and Applications XI</div>
+      <h3><a href="https://arxiv.org/abs/2404.04527" target="_blank" rel="noopener">VTR: An Optimized Vision Transformer for SAR ATR Acceleration on FPGA</a></h3>
+      <p class="authors"><b>Sachini Wickramasinghe</b>*, Dhruv Parikh*, Bingyi Zhang, Rajgopal Kannan, Viktor Prasanna, Carl Busart</p>
+      <p class="desc">A lightweight vision transformer that trains on small datasets without pretraining, with an FPGA accelerator that is 70× (30×) faster than CPU (GPU).</p>
+      <div class="btns"><a class="btn" href="https://arxiv.org/abs/2404.04527" target="_blank" rel="noopener">arXiv</a></div>
+    </li>
+    <li class="pub">
+      <div class="venue"><span class="chip">ICIP 2024</span>IEEE International Conference on Image Processing</div>
+      <h3><a href="https://arxiv.org/abs/2402.00564" target="_blank" rel="noopener">A Single Graph Convolution Is All You Need: Efficient Grayscale Image Classification</a></h3>
+      <p class="authors">Jacob Fein-Ashley, <b>Sachini Wickramasinghe</b>, Bingyi Zhang, Rajgopal Kannan, Viktor Prasanna</p>
+      <p class="desc">A graph-based grayscale image classifier with an FPGA accelerator for low-latency inference.</p>
+      <div class="btns"><a class="btn" href="https://arxiv.org/abs/2402.00564" target="_blank" rel="noopener">arXiv</a></div>
+    </li>
+  </ol>
+</section>
+
+</main>
+
+<style>
+.foot{margin-top:52px;padding-block:18px 32px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+</style>
+<footer class="foot">© 2026 Sachini Wickramasinghe</footer>
+
+</div>
+<script>
+{
+  /* If the photo is missing, drop the broken image so the initials show. */
+  for (const img of document.querySelectorAll('.photo img')) {
+    if (img.complete && !img.naturalWidth) img.remove();
+    else img.addEventListener('error', () => img.remove());
+  }
+  /* Try each logo source in order; show the first that loads at a usable size, else keep the short name. */
+  for (const img of document.querySelectorAll('.logo img[data-srcs]')) {
+    const srcs = img.dataset.srcs.split('|');
+    let i = 0;
+    const next = () => { if (i < srcs.length) img.src = srcs[i++]; else img.remove(); };
+    img.addEventListener('load', () => { if (img.naturalWidth >= 48) img.classList.add('ok'); else next(); });
+    img.addEventListener('error', next);
+    next();
+  }
+}
+</script>
+</body>
+</html>
