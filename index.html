@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sachini Wickramasinghe</title>
-<meta name="claude:search" content="A simple personal academic homepage for an electrical engineering PhD candidate. It has a short bio with the name in blue, CV, email, Google Scholar, GitHub and LinkedIn links, a photo, an education and experience list with organization logos, and selected publications with venue tags and paper links, on a plain white page with blue headings. Similar to an AcademicPages-style researcher website.">
+<meta name="claude:search" content="A simple personal academic homepage for an electrical engineering PhD candidate. It has a short bio with the name in blue, CV, email, Google Scholar, GitHub and LinkedIn links, a photo, an education and experience list with organization logos, selected publications with venue tags and paper links, and a short service list of teaching and reviewing, on a plain white page with blue headings. Similar to an AcademicPages-style researcher website.">
 <meta name="description" content="Sachini Wickramasinghe, Ph.D. candidate at USC working on hardware–software co-design for efficient transformer and vision foundation-model inference on FPGAs.">
 <meta property="og:title" content="Sachini Wickramasinghe">
 <meta property="og:description" content="Ph.D. candidate at USC working on hardware–software co-design for efficient transformer inference on FPGAs.">
@@ -51,6 +51,7 @@ section{padding-top:44px}
     <a href="#about">About</a>
     <a href="#experience">Experience</a>
     <a href="#publications">Publications</a>
+    <a href="#service">Service</a>
     <a href="files/cv.pdf" target="_blank" rel="noopener">CV</a>
   </nav>
 </header>
@@ -78,6 +79,7 @@ section{padding-top:44px}
   <div>
     <h1>Hi, I’m <span>Sachini Wickramasinghe.</span></h1>
     <p>I’m a Ph.D. candidate in Electrical and Computer Engineering at the University of Southern California, advised by <a href="https://sites.usc.edu/prasanna/" target="_blank" rel="noopener">Prof. Viktor Prasanna</a> in the <a href="https://sites.usc.edu/fpga/" target="_blank" rel="noopener">FPGA/Parallel Computing Lab</a>. I work on <strong>hardware–software co-design</strong> for <strong>efficient transformer and vision foundation-model inference on FPGAs</strong>, spanning model compression, hardware-aware model design, and accelerator architectures.</p>
+    <p>Previously, I worked as a Research and Development Engineer at <a href="https://www.synopsys.com" target="_blank" rel="noopener">Synopsys</a> in Sri Lanka. I received my B.Sc. in Electronic and Telecommunication Engineering with First Class Honours from the <a href="https://uom.lk" target="_blank" rel="noopener">University of Moratuwa</a>, Sri Lanka.</p>
     <ul class="links">
       <li><a href="files/cv.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>CV</a></li>
       <li><a href="mailto:shwickra@usc.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a></li>
@@ -217,6 +219,23 @@ section{padding-top:44px}
       <div class="btns"><a class="btn" href="https://arxiv.org/abs/2402.00564" target="_blank" rel="noopener">arXiv</a></div>
     </li>
   </ol>
+</section>
+
+<style>
+.svc{margin:0;display:grid;grid-template-columns:9.5rem minmax(0,1fr);column-gap:20px}
+.svc dt,.svc dd{margin:0;padding-block:12px;border-bottom:1px solid var(--line)}
+.svc dt{font-weight:600}
+.svc .kind{color:var(--muted)}
+@media (max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}.svc dt{border:0;padding-bottom:0}.svc dd{padding-top:2px}}
+</style>
+<section id="service" aria-labelledby="svc-h">
+  <h2 id="svc-h">Service</h2>
+  <dl class="svc">
+    <dt>Teaching</dt>
+    <dd>Teaching Assistant, EE&nbsp;451: Parallel and Distributed Computation, University of Southern California (2024&nbsp;–&nbsp;present)</dd>
+    <dt>Reviewing</dt>
+    <dd><span class="kind">Conferences and workshops:</span> ICLR&nbsp;2027, ISFPGA 2026 and&nbsp;2027, CVPR&nbsp;2026, SC&nbsp;2026, HPDC&nbsp;2026, FPL&nbsp;2024, FPT&nbsp;2024, HPEC&nbsp;2024, RAW&nbsp;2024<br><span class="kind">Journals:</span> IEEE Transactions on Parallel and Distributed Systems (TPDS), IEEE Transactions on Sustainable Computing (TSUSC), IEEE Access</dd>
+  </dl>
 </section>
 
 </main>
